@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+html, body {
+  height: 100%;
+  margin: 0;
+  background: #fef2f2;
+  color: #7f1d1d;
+}
+
+/* ── Markdown ─────────────────────────────────────────────────────────────── */
+.markdown { line-height: 1.6; color: #7f1d1d; }
+.markdown > *:first-child { margin-top: 0; }
+.markdown > *:last-child  { margin-bottom: 0; }
+.markdown p               { margin-bottom: 0.5rem; }
+.markdown p:last-child    { margin-bottom: 0; }
+.markdown strong          { font-weight: 700; color: #dc2626; }
+.markdown ul   { list-style: disc;    margin-left: 1.25rem; margin-bottom: 0.5rem; }
+.markdown ol   { list-style: decimal; margin-left: 1.25rem; margin-bottom: 0.5rem; }
+.markdown li   { margin-bottom: 0.25rem; line-height: 1.5; }
+.markdown li:last-child { margin-bottom: 0; }
+.markdown a       { color: #dc2626; text-decoration: underline; text-underline-offset: 2px; word-break: break-all; }
+.markdown a:hover { color: #b91c1c; }
+
+/* ── Audio range ──────────────────────────────────────────────────────────── */
+.audio-range {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 9999px;
+  outline: none;
+  cursor: pointer;
+}
+.audio-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: #dc2626;
+  cursor: pointer;
+  margin-top: -4.5px;
+  box-shadow: 0 0 0 3px rgba(220,38,38,0.25);
+}
+.audio-range::-moz-range-thumb {
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: #dc2626;
+  border: none;
+  cursor: pointer;
+}

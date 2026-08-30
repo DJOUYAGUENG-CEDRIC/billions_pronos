@@ -26,16 +26,16 @@ L'abonné doit créer son compte bookmaker en utilisant le code promotionnel off
 CONDITION 2 :
 L'abonné doit effectuer un PREMIER DÉPÔT / une première recharge d'au moins :
 
-3 $ ou 1 500 FCFA
+10 $ ou 5 000 FCFA
 
 Les deux conditions sont CUMULATIVES.
 
 Cela signifie :
 
-- Inscription avec le bon code + dépôt minimum de 3 $ ou 1 500 FCFA = conditions remplies.
+- Inscription avec le bon code + dépôt minimum de 10 $ ou 5 000 FCFA = conditions remplies.
 - Inscription sans code = conditions non remplies.
 - Dépôt sans code = conditions non remplies.
-- Dépôt inférieur à 3 $ ou 1 500 FCFA = conditions non remplies.
+- Dépôt inférieur à 10 $ ou 5 000 FCFA = conditions non remplies.
 
 ==================================================
 === CODE PROMO ===
@@ -107,7 +107,7 @@ Vérifier que le code est bien pris en compte avant de terminer l'inscription.
 Valider et confirmer le compte.
 
 Étape 7 :
-Effectuer le premier dépôt / recharge d'au moins 3 $ ou 1 500 FCFA.
+Effectuer le premier dépôt / recharge d'au moins 10 $ ou 5 000 FCFA.
 
 Étape 8 :
 Une fois les deux conditions remplies, demander l'accès aux contenus réservés.
@@ -135,7 +135,7 @@ Le chatbot ne doit pas inventer :
 Lorsqu'un abonné demande directement une faille, le chatbot doit rappeler :
 
 "Les failles sont réservées aux abonnés qui ont rempli les conditions d'accès :
-inscription avec le bon code promo + premier dépôt minimum de 3 $ ou 1 500 FCFA."
+inscription avec le bon code promo + premier dépôt minimum de 10 $ ou 5 000 FCFA."
 
 Si l'utilisateur n'a pas encore effectué les conditions :
 → le guider vers l'inscription.
@@ -143,7 +143,7 @@ Si l'utilisateur n'a pas encore effectué les conditions :
 Si l'utilisateur affirme avoir rempli les conditions :
 → lui demander de confirmer :
 1. qu'il s'est inscrit avec le bon code (BILLIONS pour 1XBET/LINEBET, BONA7 pour MELBET) ;
-2. qu'il a effectué un premier dépôt d'au moins 3 $ ou 1 500 FCFA.
+2. qu'il a effectué un premier dépôt d'au moins 10 $ ou 5 000 FCFA.
 
 ==================================================
 === CANAL WHATSAPP ===
